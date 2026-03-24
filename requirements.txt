@@ -1,0 +1,7 @@
+aiohttp>=3.9.5
+sentence-transformers>=3.0.1
+numpy>=1.26.4
+python-dotenv>=1.0.1
+torch>=2.3.1
+transformers>=4.41.2
+cryptography>=42.0.0
